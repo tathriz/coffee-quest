@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "titik 10 perguruan tinggi rank atas",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ID": 1, "Nama_PT": "Universitas Gadjah Mada", "Singkatan": "UGM", "Titik_Acua": "GSP", "Latitude": -7.7708604, "Longitude": 110.3752944 }, "geometry": { "type": "Point", "coordinates": [ 110.3752944, -7.7708604 ] } },
+{ "type": "Feature", "properties": { "ID": 2, "Nama_PT": "Universitas Negeri Yogyakarta", "Singkatan": "UNY", "Titik_Acua": "Rektorat", "Latitude": -7.7737245, "Longitude": 110.3836761 }, "geometry": { "type": "Point", "coordinates": [ 110.3836761, -7.7737245 ] } },
+{ "type": "Feature", "properties": { "ID": 3, "Nama_PT": "Universitas Islam Indonesia", "Singkatan": "UII", "Titik_Acua": "Rektorat (Kampus Terpadu)", "Latitude": -7.6879833, "Longitude": 110.410951 }, "geometry": { "type": "Point", "coordinates": [ 110.410951, -7.6879833 ] } },
+{ "type": "Feature", "properties": { "ID": 4, "Nama_PT": "Universitas Islam Negeri", "Singkatan": "Uinsuka", "Titik_Acua": "Rektorat", "Latitude": -7.7848501, "Longitude": 110.3940052 }, "geometry": { "type": "Point", "coordinates": [ 110.3940052, -7.7848501 ] } },
+{ "type": "Feature", "properties": { "ID": 5, "Nama_PT": "Universitas Sanata Dharma", "Singkatan": "Sandhar", "Titik_Acua": "Auditorium", "Latitude": -7.7755468, "Longitude": 110.3884877 }, "geometry": { "type": "Point", "coordinates": [ 110.3884877, -7.7755468 ] } },
+{ "type": "Feature", "properties": { "ID": 6, "Nama_PT": "Universitas Amikom Yogyakarta", "Singkatan": "Amikom", "Titik_Acua": "Rektorat", "Latitude": -7.760055, "Longitude": 110.4042639 }, "geometry": { "type": "Point", "coordinates": [ 110.4042639, -7.760055 ] } },
+{ "type": "Feature", "properties": { "ID": 7, "Nama_PT": "Universitas Respati Yogyakarta", "Singkatan": "Unriyo", "Titik_Acua": "Rektorat", "Latitude": -7.7600545, "Longitude": 110.3869626 }, "geometry": { "type": "Point", "coordinates": [ 110.3869626, -7.7600545 ] } },
+{ "type": "Feature", "properties": { "ID": 8, "Nama_PT": "Universitas Atma Jaya Yogyakarta", "Singkatan": "UAJY", "Titik_Acua": "Rektorat", "Latitude": -7.78052, "Longitude": 110.4112809 }, "geometry": { "type": "Point", "coordinates": [ 110.4112809, -7.78052 ] } },
+{ "type": "Feature", "properties": { "ID": 9, "Nama_PT": "Universitas Pembangunan Nasional Veteran Yogyakarta", "Singkatan": "UPNVY", "Titik_Acua": "Rektorat", "Latitude": -7.7638649, "Longitude": 110.3982379 }, "geometry": { "type": "Point", "coordinates": [ 110.3982379, -7.7638649 ] } },
+{ "type": "Feature", "properties": { "ID": 10, "Nama_PT": "Universitas Aisyiyah Yogyakarta", "Singkatan": "Unisa", "Titik_Acua": "Rektorat", "Latitude": -7.7683667, "Longitude": 110.2677727 }, "geometry": { "type": "Point", "coordinates": [ 110.2677727, -7.7683667 ] } }
+]
+}
